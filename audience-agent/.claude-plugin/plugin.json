@@ -1,0 +1,6 @@
+{
+  "name": "audience-agent",
+  "version": "0.1.0",
+  "description": "Find, suggest and (with confirmation) build TV audience segments, with audience policy rules enforced in code.",
+  "keywords": ["audiences", "advertising", "segments"]
+}

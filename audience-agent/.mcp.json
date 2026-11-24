@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "audiences": {
+      "command": "uv",
+      "args": ["run", "--no-project", "--with", "mcp>=1.2,<2", "python", "${CLAUDE_PLUGIN_ROOT}/lib/audiences_mcp.py"]
+    }
+  }
+}

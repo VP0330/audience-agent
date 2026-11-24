@@ -1,0 +1,16 @@
+{
+  "description": "Audience policy guards: block bypassing the guarded tools, and check final answers.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|WebFetch|Read|Grep|Glob",
+        "hooks": [{"type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/block_bypass.py\"", "timeout": 10}]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [{"type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/output_guard.py\"", "timeout": 30}]
+      }
+    ]
+  }
+}

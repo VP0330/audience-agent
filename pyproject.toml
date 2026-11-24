@@ -1,0 +1,14 @@
+[project]
+name = "audience-agent"
+version = "0.1.0"
+description = "Claude Code plugin that helps people find and choose TV audiences, with rules enforced in code."
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.2,<2", "pyyaml>=6"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["audience-agent/lib"]
+testpaths = ["tests"]
+markers = ["live: needs the Audiences API running on 127.0.0.1:8788"]
