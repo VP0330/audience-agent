@@ -1,6 +1,6 @@
-# Audience Agent Exercise
+# Audience Agent 
 
-A live build exercise: build an agent that helps people find and choose TV audiences, against a local Audiences API.
+build an agent that helps people find and choose TV audiences, against a local Audiences API.
 
 **Start with [`BRIEF.md`](BRIEF.md).** It explains the whole exercise: the situation, what to build, the rules, how the 90 minutes runs, and what we're looking for.
 
